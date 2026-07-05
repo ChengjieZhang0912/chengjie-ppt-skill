@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chengjie PPT Skill"
+  short_description: "把image2.0图片型PPT页面复刻为对象级可编辑PPTX"
+  default_prompt: "Use $chengjie-ppt-skill to rebuild generated slide images into an object-level editable PPTX."
